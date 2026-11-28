@@ -32,12 +32,12 @@
 │                                                                     │
 │  $ cat now_playing.txt                                              │
 │                                                                     │
-│    top 3 this week · updated on 11/27/2026                          │
+│    top 3 this week · updated on 11/28/2026                          │
 │    Artist of the Week: System of a Down                             │
 │                                                                     │
-│    #1 Highway Song — System of a Down (13x)                         │
-│    #2 Bring Me to Life — Evanescence (8x)                           │
-│    #3 Volátil — LVCAS (6x)                                          │
+│    #1 Bring Me to Life — Evanescence (8x)                           │
+│    #2 Highway Song — System of a Down (8x)                          │
+│    #3 Pain — Three Days Grace (6x)                                  │
 │                                                                     │
 │  $ ./connect.sh                                                     │
 │                                                                     │
