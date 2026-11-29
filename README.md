@@ -32,7 +32,7 @@
 │                                                                     │
 │  $ cat now_playing.txt                                              │
 │                                                                     │
-│    top 3 this week · updated on 11/28/2026                          │
+│    top 3 this week · updated on 11/29/2026                          │
 │    Artist of the Week: System of a Down                             │
 │                                                                     │
 │    #1 Bring Me to Life — Evanescence (8x)                           │
